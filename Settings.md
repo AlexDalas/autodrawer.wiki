@@ -65,7 +65,7 @@ This clears the current log file.
 
 This is intended for advanced users whom want to create their own themes to their liking. It uses Hex codes to change values.
 
-See more here.
+See more [here](https://github.com/AlexCYP/autodrawer/wiki/Theme-Editor).
 
 # Open Logs
 
