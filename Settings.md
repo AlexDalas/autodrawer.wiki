@@ -10,15 +10,15 @@ The offset position will offset the cursor by the X and the Y position when draw
 
 ## Enable offset 
 
-This enables the X and Y textboxes, allowing the user to input X and Y offsets.
+This enables the X and Y text boxes, allowing the user to input X and Y offsets.
 
 ## Turn on logs
 
-
+This option turns on the logs, which can be accessed in the console or the log files.
 
 ## Printer mode
 
-
+Printer mode changes the way the AutoDrawer draws by drawing it from the top downwards (like a printer).
 
 # Themes
 
@@ -36,9 +36,25 @@ This reloads the current theme. This is useful if you are actively editing theme
 
 This opens the logs in real time. You can only access it if you have logs enabled.
 
+![Screenshot_20221227_230906](https://user-images.githubusercontent.com/48403821/209664745-0a0440af-9f06-4322-beea-c8fb114f9bdd.png)
+
+## Save Logs
+
+Saves the current logs to a text file.
+
+## Open Logs
+
+This opens the directory where the logs are stored.
+
+## Clear Logs
+
+This clears the current log file.
+
 # Theme Editor
 
 This is intended for advanced users whom want to create their own themes to their liking. It uses Hex codes to change values.
+
+See more here.
 
 # Open Logs
 
