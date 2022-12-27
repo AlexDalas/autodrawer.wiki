@@ -35,6 +35,7 @@ The transparency threshold does the same as the black threshold, but with transp
 # Processing images
 
 ![Screenshot_20221227_234030](https://user-images.githubusercontent.com/48403821/209668063-152e560c-4303-4723-bd87-5db3f8c04d13.png)
+
 Upload an image by clicking "Upload image". You will be greeted by your system's file viewer. Choose a file then it should look like this.
 
 (Note, you can also drag and drop images)
@@ -50,7 +51,7 @@ If you want to draw it larger, up the scale under the image.
 ![Screenshot_20221227_234458](https://user-images.githubusercontent.com/48403821/209668580-1fc44058-78be-4bb3-b20e-531609bc9459.png)
 ![Screenshot_20221227_234509](https://user-images.githubusercontent.com/48403821/209668596-fb1002dd-5884-4f3b-8901-ce3bdb686eaa.png)
 
-Now click process image. It should turn the image black and white, or sharpen the image.
+Now click process image. It should turn the image into an indexed image.
 
 ![Screenshot_20221227_234535](https://user-images.githubusercontent.com/48403821/209668646-0ae960ca-7cd4-4426-8896-a00e7dd40c32.png)
 
