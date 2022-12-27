@@ -1,0 +1,1 @@
+See the [Quickstart](https://github.com/AlexCYP/autodrawer/wiki/Quickstart) section.
