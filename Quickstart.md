@@ -1,6 +1,6 @@
 # Installing
 
-See the installation section.
+See the [installation section](https://github.com/AlexCYP/autodrawer/wiki/Installation).
 
 # Run
 
