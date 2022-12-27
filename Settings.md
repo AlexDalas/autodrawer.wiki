@@ -61,6 +61,7 @@ This clears the current log file.
 # Theme Editor
 
 ![Screenshot_20221227_231335](https://user-images.githubusercontent.com/48403821/209665168-fdd17f57-d767-47b6-bf27-d1c2798d2b26.png)
+![Screenshot_20221227_231428](https://user-images.githubusercontent.com/48403821/209665301-a8e3860c-08c3-4d80-8415-3cd3b8c124f2.png)
 
 This is intended for advanced users whom want to create their own themes to their liking. It uses Hex codes to change values.
 
