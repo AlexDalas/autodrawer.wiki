@@ -1,1 +1,1 @@
-We need time to create this page, check back later!
+We need time to create this page, check back later or [go to the discord](https://www.discord.gg/rwvUFraDnb)!
