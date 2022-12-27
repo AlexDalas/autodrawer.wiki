@@ -10,4 +10,4 @@ Load Config loads the configs that were saved.
 
 ![Screenshot_20221227_232129](https://user-images.githubusercontent.com/48403821/209666017-94f07e84-34ed-431d-93a7-326983b70041.png)
 
-Once you set a directory, it will list every single config file and will let you click on the config to load it.
+Once you set a directory, it will list every single config file in that directory and will let you click on the config to load it.
