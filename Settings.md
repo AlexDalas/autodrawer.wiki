@@ -4,9 +4,13 @@ The settings will contain a couple of options.
 
 # Offset Position
 
+![Screenshot_20221227_231151](https://user-images.githubusercontent.com/48403821/209664979-11e72755-69b4-4eb9-943e-2c96cf3b2515.png)
+
 The offset position will offset the cursor by the X and the Y position when drawing. To enable this, you have to click the "Enable Offset" box in the Options section.
 
 # Options
+
+![Screenshot_20221227_231232](https://user-images.githubusercontent.com/48403821/209665054-42b2c120-7bba-4d51-826c-066a0d5ac8f0.png)
 
 ## Enable offset 
 
@@ -22,6 +26,8 @@ Printer mode changes the way the AutoDrawer draws by drawing it from the top dow
 
 # Themes
 
+![Screenshot_20221227_231248](https://user-images.githubusercontent.com/48403821/209665085-cba17c4e-495b-42d4-884c-8eae1178bebb.png)
+
 The dialog box allows you to choose your app-wide theme. You can choose light, dark, or add more themes.
 
 ## Open Themes
@@ -33,6 +39,8 @@ This opens the directory where the themes are located. You are able to add theme
 This reloads the current theme. This is useful if you are actively editing themes.
 
 # Open Console
+
+![Screenshot_20221227_231319](https://user-images.githubusercontent.com/48403821/209665146-bc93b45e-0a2a-4951-8f03-808bb29d0aa4.png)
 
 This opens the logs in real time. You can only access it if you have logs enabled.
 
@@ -52,14 +60,20 @@ This clears the current log file.
 
 # Theme Editor
 
+![Screenshot_20221227_231335](https://user-images.githubusercontent.com/48403821/209665168-fdd17f57-d767-47b6-bf27-d1c2798d2b26.png)
+
 This is intended for advanced users whom want to create their own themes to their liking. It uses Hex codes to change values.
 
 See more here.
 
 # Open Logs
 
+![Screenshot_20221227_231347](https://user-images.githubusercontent.com/48403821/209665189-c5842e48-bb34-4ff0-a4d6-d8c694e6341a.png)
+
 This opens the directory where the logs are stored.
 
 # Discord, Latest Release, and GitHub
+
+![Screenshot_20221227_231356](https://user-images.githubusercontent.com/48403821/209665219-bf2b74cf-12dd-434b-9f1a-5ff59f7aa47b.png)
 
 These open up the corresponding links.
