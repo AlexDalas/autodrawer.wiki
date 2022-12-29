@@ -24,12 +24,19 @@ To build for Linux, follow the steps below.
 
 `
 sudo apt install qt5-default # Ubuntu/Debian-based distributions
+
 sudo dnf install qt5-qtbase-devel # Fedora / Red Hat-based distributions
+
 sudo pacman -S qt5-base # Arch-based distributions
+
 sudo yum install qt5-qtbase-devel # CentOS / RHEL-based distributions
+
 sudo zypper install libqt5-qtbase-devel # openSUSE
+
 emerge --ask dev-qt/qtcore # Gentoo
+
 slackpkg install qt5 # Slackware
+
 apk add qt5-qtbase-dev # Alpine
 
 `
@@ -38,13 +45,21 @@ apk add qt5-qtbase-dev # Alpine
 
 `
 sudo apt-get install qtcreator # Ubuntu/Debian-based distributions
+
 sudo dnf install qt-creator # Fedora / Red Hat-based distributions
+
 sudo pacman -S qtcreator # Arch-based Distributions 
+
 sudo yum install qt-creator # CentOS/RHEL-based Distributions
+
 sudo zypper install qtcreator # openSUSE
+
 emerge qtcreator # Gentoo
+
 sudo slackpkg install qtcreator # Slackware
+
 sudo apk add qtcreator # Alpine
+
 `
 [QT online installer](https://www.qt.io/download-qt-installer).
 
