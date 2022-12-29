@@ -39,21 +39,21 @@ To build for Linux, follow the steps below.
 
 2. Install the QT Creator IDE: The QT Creator Integrated Development Environment (IDE) is a tool that allows you to develop QT applications. You can install it by running the following command:
 
-`sudo apt-get install qtcreator # Ubuntu/Debian-based distributions`
+`sudo apt-get install qtcreator` # Ubuntu/Debian-based distributions
 
-`sudo dnf install qt-creator # Fedora / Red Hat-based distributions`
+`sudo dnf install qt-creator` # Fedora / Red Hat-based distributions
 
-`sudo pacman -S qtcreator # Arch-based Distributions`
+`sudo pacman -S qtcreator` # Arch-based Distributions
 
-`sudo yum install qt-creator # CentOS/RHEL-based Distributions`
+`sudo yum install qt-creator` # CentOS/RHEL-based Distributions
 
-`sudo zypper install qtcreator # openSUSE`
+`sudo zypper install qtcreator` # openSUSE
 
-`emerge qtcreator # Gentoo`
+`emerge qtcreator` # Gentoo
 
-`sudo slackpkg install qtcreator # Slackware`
+`sudo slackpkg install qtcreator` # Slackware
 
-`sudo apk add qtcreator # Alpine`
+`sudo apk add qtcreator` # Alpine
 
 `
 [QT online installer](https://www.qt.io/download-qt-installer).
