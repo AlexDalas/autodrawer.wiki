@@ -1,8 +1,6 @@
 # Windows
 
-1. Install the QT libraries: You will need to install the QT libraries on your system in order to build a QT project. You can download the QT libraries from the QT website and run the installer to install them on your system.
-
-[Click here](https://www.qt.io/download-qt-installer) to download the QT online installer.
+1. Install the QT libraries: You will need to install the QT libraries on your system in order to build a QT project. You can download the QT libraries from the QT website and run the installer to install them on your system. [Click here](https://www.qt.io/download-qt-installer) to download the QT online installer.
 
 2. Install the QT Creator IDE: The QT Creator Integrated Development Environment (IDE) is a tool that allows you to develop QT applications. You can download the QT Creator from the QT website and run the installer to install it on your system.
 
@@ -22,21 +20,21 @@ To build for Linux, follow the steps below.
 
 1. Install the QT libraries: You will need to install the QT libraries on your system in order to build a QT project. You can do this by running the following command:
 
-`sudo apt install qt5-default # Ubuntu/Debian-based distributions`
+`sudo apt install qt5-default` # Ubuntu/Debian-based distributions
 
-`sudo dnf install qt5-qtbase-devel # Fedora / Red Hat-based distributions`
+`sudo dnf install qt5-qtbase-devel` # Fedora / Red Hat-based distributions
 
-`sudo pacman -S qt5-base # Arch-based distributions`
+`sudo pacman -S qt5-base` # Arch-based distributions
 
-`sudo yum install qt5-qtbase-devel # CentOS / RHEL-based distributions`
+`sudo yum install qt5-qtbase-devel` # CentOS / RHEL-based distributions
 
-`sudo zypper install libqt5-qtbase-devel # openSUSE`
+`sudo zypper install libqt5-qtbase-devel` # openSUSE
 
-`emerge --ask dev-qt/qtcore # Gentoo`
+`emerge --ask dev-qt/qtcore` # Gentoo
 
-`slackpkg install qt5 # Slackware`
+`slackpkg install qt5` # Slackware
 
-`apk add qt5-qtbase-dev # Alpine`
+`apk add qt5-qtbase-dev` # Alpine
 
 
 2. Install the QT Creator IDE: The QT Creator Integrated Development Environment (IDE) is a tool that allows you to develop QT applications. You can install it by running the following command:
