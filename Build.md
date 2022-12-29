@@ -55,8 +55,7 @@ To build for Linux, follow the steps below.
 
 `sudo apk add qtcreator` # Alpine
 
-`
-[QT online installer](https://www.qt.io/download-qt-installer).
+[QT online installer](https://www.qt.io/download-qt-installer)
 
 3. Download the AutoDrawer source code: You will need to obtain the source code for the AutoDrawer project in order to build it. You can do this by either cloning the project from a version control system like Git, or by downloading a zip file of the source code from a website.
 
